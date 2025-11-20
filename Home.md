@@ -77,7 +77,9 @@ alphabet-investor-pdfs
 ![1.3.2](https://github.com/pottava/ai-app-handson/wiki/images/1-3-2.png)
 
 
-## 2.1. アプリを試す
+# 2. Vertex AI Search を利用する
+
+## 2.1. プレビューを試す
 
 データストアの準備ができたら、左のメニューの `プレビュー` をクリックしましょう！
 
@@ -92,9 +94,18 @@ alphabet-investor-pdfs
 ![2.1.3](https://github.com/pottava/ai-app-handson/wiki/images/2-1-3.png)
 
 
-## Congratulations!
+## 2.2. 設定を変更する
 
-以上で Vertex AI Search のアプリケーションは完成です。  
-ぜひ実際にプレビュー画面などを触ってみてください！
+アプリケーションの挙動はある程度設定で変更ができます。左のメニューの `構成` をクリックしましょう！
 
-お疲れさまでした 🎉
+![2.2.1](https://github.com/pottava/ai-app-handson/wiki/images/2-2-1.png)
+
+ぜひどんな設定項目があるか眺めてみてください。  
+もし設定を変更した場合は、画面一番下の `保存して公開` してください。
+
+![2.2.2](https://github.com/pottava/ai-app-handson/wiki/images/2-2-2.png)
+
+
+# Congratulations!
+
+以上です。お疲れさまでした 🎉
