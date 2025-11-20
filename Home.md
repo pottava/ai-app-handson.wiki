@@ -22,6 +22,7 @@ Vertex AI Search を管理者視点で作り、ユーザー視点で実際に使
 
 ![1.1.3](https://github.com/pottava/ai-app-handson/wiki/images/1-1-3.png)
 
+
 ## 1.2. アプリの作成
 
 作成するアプリの種類から `カスタム検索` の `作成` をクリックします。
@@ -63,6 +64,33 @@ alphabet-investor-pdfs
 アプリケーションの設定ができたので、改めて `作成` をクリックしてください。
 
 ![1.2.6](https://github.com/pottava/ai-app-handson/wiki/images/1-2-6.png)
+
+
+## 1.3. アプリの完成を待つ
+
+データストアの準備が整うのを待ちましょう。左のメニューから `データ` をクリックします。
+
+![1.3.1](https://github.com/pottava/ai-app-handson/wiki/images/1-3-1.png)
+
+以下の画面で `前回のドキュメントのインポート` が緑色（正常に完了）になるまで待ちましょう。
+
+![1.3.2](https://github.com/pottava/ai-app-handson/wiki/images/1-3-2.png)
+
+
+## 2.1. アプリを試す
+
+データストアの準備ができたら、左のメニューの `プレビュー` をクリックしましょう！
+
+![2.1.1](https://github.com/pottava/ai-app-handson/wiki/images/2-1-1.png)
+
+入力欄に決算に関係ありそうなことを問い合わせてみてください。
+
+![2.1.2](https://github.com/pottava/ai-app-handson/wiki/images/2-1-2.png)
+
+関係のないことには応答できないことも確認できます。
+
+![2.1.3](https://github.com/pottava/ai-app-handson/wiki/images/2-1-3.png)
+
 
 ## Congratulations!
 
