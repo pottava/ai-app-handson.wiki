@@ -26,6 +26,10 @@ Vertex AI Search を管理者視点で作り、ユーザー視点で実際に使
 
 作成するアプリの種類から `カスタム検索` の `作成` をクリックします。
 
+![1.1.4](https://github.com/pottava/ai-app-handson/wiki/images/1-1-4.png)
+
+`アプリ名` と `会社名` は任意です。例えば sample などと入力し `続行` をクリックしてください。
+
 ![1.2.1](https://github.com/pottava/ai-app-handson/wiki/images/1-2-1.png)
 
 RAG の検索対象となる **データストア** を作ります。`データストアを作成` をクリックします。
